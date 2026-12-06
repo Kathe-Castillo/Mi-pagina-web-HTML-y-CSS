@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katherine Castillo — Desarrollo de Software</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header class="barra-top">
+    <a href="#inicio" class="marca-top">Katherine Castillo</a>
+
+    <nav class="enlaces-top" aria-label="Menú principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#enfoque">Enfoque</a>
+      <a href="#practicas">Prácticas</a>
+      <a href="#preguntas">Notas</a>
+      <a href="#forma-de-ser">Sobre mí</a>
+      <button type="button" id="btn-tono" class="btn-tono">Cambiar azul</button>
+    </nav>
+  </header>
+
+  <main class="envoltorio">
+    <!-- PORTADA -->
+    <section id="inicio" class="portada">
+      <div class="portada-izq">
+        <p class="etiqueta-superior">DESARROLLO DE SOFTWARE · IST CORDILLERA</p>
+        <h1>Katherine Castillo</h1>
+        <p class="bajada">
+          Estudiante de Desarrollo de Software en el Instituto Superior Tecnológico Cordillera.
+          Voy armando mis prácticas de programación, bases de datos y desarrollo web paso a paso.
+        </p>
+        <div class="botones-portada">
+          <a href="#practicas" class="btn-principal">Ver prácticas</a>
+          <a href="#forma-de-ser" class="btn-suave">Cómo trabajo</a>
+        </div>
+      </div>
+
+      <aside class="portada-der">
+        <div class="tarjeta-estado">
+          <span class="estado-badge">En curso</span>
+          <h2>Resumen de etapa</h2>
+          <ul class="datos-lista">
+            <li><span>Carrera</span><strong>Desarrollo de Software</strong></li>
+            <li><span>Instituto</span><strong>IST Cordillera</strong></li>
+            <li><span>Enfoque</span><strong>Web, lógica y datos</strong></li>
+            <li><span>Publicación</span><strong>GitHub Pages</strong></li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ENFOQUE Y PROGRESO -->
+    <section id="enfoque" class="panel">
+      <div class="encabezado-panel">
+        <h2>Lo que voy trabajando</h2>
+        <p>Un vistazo sencillo a las áreas que estoy reforzando en clase y por mi cuenta.</p>
+      </div>
+
+      <div class="grid-enfoque">
+        <div class="caja-progreso">
+          <div class="progreso-cabecera">
+            <span>HTML5 &amp; CSS3</span>
+            <span>75%</span>
+          </div>
+          <div class="barra-fondo">
+            <div class="barra-relleno" style="width: 75%;"></div>
+          </div>
+          <p>Estructura de páginas, selectores, cajas, enlaces y estilos en negro y azul.</p>
+        </div>
+
+        <div class="caja-progreso">
+          <div class="progreso-cabecera">
+            <span>Lógica y Programación</span>
+            <span>70%</span>
+          </div>
+          <div class="barra-fondo">
+            <div class="barra-relleno" style="width: 70%;"></div>
+          </div>
+          <p>Resolución de problemas, condiciones, estructuras y práctica constante.</p>
+        </div>
+
+        <div class="caja-progreso">
+          <div class="progreso-cabecera">
+            <span>Bases de Datos</span>
+            <span>65%</span>
+          </div>
+          <div class="barra-fondo">
+            <div class="barra-relleno" style="width: 65%;"></div>
+          </div>
+          <p>Organización de tablas, relaciones básicas y consultas de información.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRÁCTICAS CON FILTRO -->
+    <section id="practicas" class="panel">
+      <div class="encabezado-panel">
+        <h2>Prácticas y temas</h2>
+        <p>Filtra por categoría para revisar lo que he ido probando.</p>
+      </div>
+
+      <div class="filtros">
+        <button type="button" class="btn-filtro activo" data-filtro="todos">Todos</button>
+        <button type="button" class="btn-filtro" data-filtro="web">Web</button>
+        <button type="button" class="btn-filtro" data-filtro="codigo">Programación</button>
+        <button type="button" class="btn-filtro" data-filtro="datos">Bases de datos</button>
+      </div>
+
+      <div class="grid-practicas">
+        <article class="tarjeta-practica" data-categoria="web">
+          <span class="tag-cat">Web</span>
+          <h3>Sitio web en GitHub Pages</h3>
+          <p>Publicación de archivos HTML y CSS para abrir la página en el navegador mediante enlace.</p>
+        </article>
+
+        <article class="tarjeta-practica" data-categoria="web">
+          <span class="tag-cat">Web</span>
+          <h3>Interacción básica con JS</h3>
+          <p>Filtros, botones y respuestas sencillas al interactuar con elementos de la página.</p>
+        </article>
+
+        <article class="tarjeta-practica" data-categoria="codigo">
+          <span class="tag-cat">Programación</span>
+          <h3>Ejercicios de lógica</h3>
+          <p>Prácticas para ordenar pasos, validar datos y entender el flujo de ejecución.</p>
+        </article>
+
+        <article class="tarjeta-practica" data-categoria="datos">
+          <span class="tag-cat">Bases de datos</span>
+          <h3>Tablas y consultas</h3>
+          <p>Estructura de entidades, campos y consultas básicas para recuperar registros.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ACORDEÓN DE NOTAS -->
+    <section id="preguntas" class="panel">
+      <div class="encabezado-panel">
+        <h2>Notas rápidas</h2>
+        <p>Haz clic en cada bloque para abrir o cerrar el detalle.</p>
+      </div>
+
+      <div class="acordeon">
+        <div class="acordeon-item">
+          <button type="button" class="acordeon-btn">¿Qué estoy estudiando actualmente?</button>
+          <div class="acordeon-contenido oculto">
+            <p>Estoy cursando Desarrollo de Software en el Instituto Superior Tecnológico Cordillera, combinando teoría y práctica.</p>
+          </div>
+        </div>
+
+        <div class="acordeon-item">
+          <button type="button" class="acordeon-btn">¿Cómo se armó esta página?</button>
+          <div class="acordeon-contenido oculto">
+            <p>Está hecha con HTML5 para la estructura, CSS para los estilos oscuros y azules, y JavaScript para los filtros y botones.</p>
+          </div>
+        </div>
+
+        <div class="acordeon-item">
+          <button type="button" class="acordeon-btn">¿Qué sigue en mi práctica?</button>
+          <div class="acordeon-contenido oculto">
+            <p>Seguir haciendo ejercicios, ordenar mejor el código y sumar nuevas prácticas conforme avance el curso.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ / FORMA DE SER -->
+    <section id="forma-de-ser" class="panel">
+      <div class="encabezado-panel">
+        <h2>Cómo soy y cómo trabajo</h2>
+        <p>Un poco de lo que me define en el día a día y al momento de estudiar o resolver algo.</p>
+      </div>
+
+      <div class="grid-cualidades">
+        <article class="cualidad-card">
+          <h3>Responsable y respetuosa</h3>
+          <p>Me tomo en serio mis compromisos, cuido el trato con los demás y cumplo con lo que me toca hacer.</p>
+        </article>
+
+        <article class="cualidad-card">
+          <h3>Perseverante hasta que salga</h3>
+          <p>Si algo no me sale a la primera, me esfuerzo bastante, reviso y sigo intentando hasta lograrlo.</p>
+        </article>
+
+        <article class="cualidad-card">
+          <h3>Gusto por aprender</h3>
+          <p>Me gusta descubrir cosas nuevas, entender cómo funcionan y seguir mejorando con la práctica.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Katherine Castillo · Desarrollo de Software · Instituto Superior Tecnológico Cordillera</p>
+  </footer>
+
+  <script>
+    // Alternar tonalidad azul principal
+    const btnTono = document.getElementById("btn-tono");
+    btnTono.addEventListener("click", () => {
+      document.body.classList.toggle("modo-cian");
+    });
+
+    // Filtrar tarjetas de prácticas
+    const botonesFiltro = document.querySelectorAll(".btn-filtro");
+    const tarjetasPractica = document.querySelectorAll(".tarjeta-practica");
+
+    botonesFiltro.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const valor = btn.getAttribute("data-filtro");
+        botonesFiltro.forEach((b) => b.classList.remove("activo"));
+        btn.classList.add("activo");
+
+        tarjetasPractica.forEach((tarjeta) => {
+          const cat = tarjeta.getAttribute("data-categoria");
+          if (valor === "todos" || cat === valor) {
+            tarjeta.classList.remove("oculta");
+          } else {
+            tarjeta.classList.add("oculta");
+          }
+        });
+      });
+    });
+
+    // Acordeón
+    const botonesAcordeon = document.querySelectorAll(".acordeon-btn");
+    botonesAcordeon.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const contenido = btn.nextElementSibling;
+        contenido.classList.toggle("oculta");
+      });
+    });
+  </script>
+
+</body>
+</html>
